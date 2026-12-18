@@ -19,7 +19,6 @@
   var dn = null;
   try { dn = new Intl.DisplayNames(['en'], { type: 'region' }); } catch (e) { /* old browser */ }
   function cname(cc) { if (FIX[cc]) return FIX[cc]; try { return (dn && dn.of(cc)) || cc; } catch (e) { return cc; } }
-  function inC(cc) { var n = cname(cc); return /^(United|Netherlands|Philippines|Maldives|Czech|Gambia|Bahamas)/.test(n) ? 'in the ' + n : 'in ' + n; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
   var params = new URLSearchParams(location.search);
@@ -117,19 +116,11 @@
     if (!first) { b.classList.add('bump'); setTimeout(function () { b.classList.remove('bump'); }, 900); }
   }
 
-  function totalFor(cc, v) {
-    if (cc === 'ALL') { var s = 0; for (var k in totals) s += totals[k][v] || 0; return s; }
-    return (totals[cc] && totals[cc][v]) || 0;
-  }
-
   function renderChrome(data) {
     if (STRIP) return;
     setStat('sProducts', data.products);
     setStat('sCountries', data.countries);
     setStat('s24', data.checked_24h);
-    var n = totalFor(country, verdict);
-    var what = verdict === 'all' ? 'products' : V[verdict].toLowerCase() + ' products';
-    document.getElementById('gateTitle').textContent = 'See all ' + n.toLocaleString('en') + ' ' + what + ' checked ' + (country === 'ALL' ? 'in ' + Object.keys(totals).length + ' countries' : inC(country));
     var top = brands[country] || [];
     var list = document.getElementById('toplist');
     list.textContent = '';

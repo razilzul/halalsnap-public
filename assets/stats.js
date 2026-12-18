@@ -90,7 +90,9 @@
           var r = new URLSearchParams(u.searchParams.get('referrer') || '');
           placement = r.get('utm_campaign') || '';
         }
-        send('store_button_click', { store: store, placement: placement || 'untagged' });
+        // #922: which button on the page (top = under the verdict, band = the app section).
+        var spot = a.getAttribute('data-spot') || undefined;
+        send('store_button_click', { store: store, placement: placement || 'untagged', spot: spot });
       } catch (e) { /* never break a link */ }
     }, true);
   } catch (e) { /* never break the page */ }
