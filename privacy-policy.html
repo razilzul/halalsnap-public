@@ -64,28 +64,42 @@
 <body>
     <div class="container">
         <h1>HalalSnap Privacy Policy</h1>
-        <div class="effective-date">Effective Date: January 2025 · Updated: 18 December 2026</div>
+        <div class="effective-date">Effective Date: January 2025 · Updated: 25 December 2026</div>
 
         <h2>1. Introduction</h2>
-        <p>HalalSnap ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.</p>
+        <p>HalalSnap ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application and visit halalsnap.org. HalalSnap has no accounts: we never ask for your name, email or phone number to use the app. Instead, the app makes a random device ID, and the records described below are linked to that ID where we say so.</p>
 
         <h2>2. Information We Collect</h2>
         <h3>Camera Access</h3>
-        <p>We request camera permission to allow you to scan product ingredients and packaging for halal verification analysis. Photos are processed locally on your device and sent securely to our analysis service.</p>
+        <p>We request camera permission to allow you to scan product ingredients and packaging for halal verification analysis. Each photo you scan is made smaller on your phone, then sent over an encrypted connection to our server and to Google Gemini, the AI service that reads it. Photos from scans that work normally are not kept by us.</p>
+
+        <h3>What Is Sent With a Scan</h3>
+        <p>With the photo we send your device ID, your school of thought, your app language, the region and time zone set on your phone, and any note you add. If you switch on checks in "Watch for" (allergens, sugar, keto or pregnancy), those picks are sent with each scan so we can check the label for them, and they are passed to Google Gemini with it. We do not store which picks you made in the product records described below.</p>
+        <p>If you scan a barcode, or the ingredient list is not in the photo, the app may look the product up on Open Food Facts or its sister databases. That request goes straight from your phone and carries the barcode or the product's name and brand.</p>
         
         <h3>Usage Data</h3>
-        <p>We collect anonymous usage statistics to improve our app, including:</p>
+        <p>We collect usage data to improve the app, fix problems and find brands to work with on halal options. It is linked to your device ID, not to your name or email, and it includes:</p>
         <ul>
-            <li>Number of scans performed</li>
-            <li>App usage frequency</li>
-            <li>Feature usage patterns</li>
+            <li>When you open the app, and the screens and features you use</li>
+            <li>Your scans: the product's name, brand and category, the first few ingredients, the verdict and how sure we were, and whether the scan worked</li>
+            <li>Your school of thought, app language, app version, phone type and plan</li>
+            <li>How many allergens you watch for (not which ones), and whether the sugar, keto and pregnancy checks are on</li>
+            <li>Plans you look at and purchases you make, with the price (never your card details, which only Apple or Google see)</li>
+            <li>Your country and rough area, worked out from your internet address. This is often your city and sometimes your postal code. We never read your phone's GPS location</li>
         </ul>
+        <p>This usage data is processed for us by PostHog, our analytics provider in the United States. The app has no switch to turn it off.</p>
+
+        <h3>Crash Reports</h3>
+        <p>If the app crashes or hits an error, a technical report (the error, your phone model, system version and app version) goes to Sentry, our crash reporting provider in the United States. It contains no photos and no analysis text.</p>
+
+        <h3>Scan Balance, Purchases and Invites</h3>
+        <p>We keep your scan balance, your plan, purchase records and any invite or promo codes you use on our server, linked to your device ID. When you buy or restore a plan, we check the purchase with Apple or Google.</p>
 
         <h3>Feedback and Reports</h3>
-        <p>If you send feedback from Settings, or tap "This looks wrong?" on a result, we store what you send so we can fix verdicts. A report contains your note and the reason you picked, the verdict and the ingredients we read for that scan, your school of thought, your region, your app language and version, your platform, and an anonymous device identifier. If you report a result, we may also keep the photo from that scan (see "Photos From Scans That Go Wrong" below).</p>
+        <p>If you send feedback from Settings, or tap "This looks wrong?" on a result, we store what you send so we can fix verdicts. A report contains your note and the reason you picked, the verdict and the ingredients we read for that scan, your school of thought, your region, your app language and version, your platform, and your device ID. Reports do not include the photo. Feedback also reaches our inbox by email, sent through Resend, our email provider.</p>
 
         <h3>Photos From Scans That Go Wrong</h3>
-        <p>When a scan fails, when we cannot read the full ingredient list, when our analysis service has to try a second time because its first answer was blocked, or when you report a result as wrong, we may keep the photo from that scan. They are anonymous. We use them only to find out what went wrong, to fix it, and to improve the quality and accuracy of HalalSnap's answers, for example to check whether the app should have been able to read the label. They are stored privately, seen only by the HalalSnap team, never used for advertising, never sold or shared, and not linked to your name or account. We delete them automatically after 90 days (3 months). Photos from scans that work normally are not kept.</p>
+        <p>When a scan fails, when we cannot read the full ingredient list, or when our analysis service has to try a second time because its first answer was blocked, we may keep the photo from that scan. These photos are stored without your device ID. We use them only to find out what went wrong, to fix it, and to improve the quality and accuracy of HalalSnap's answers, for example to check whether the app should have been able to read the label. They are stored privately, seen only by the HalalSnap team, never used for advertising, never sold, and not linked to your name. We delete them automatically after 90 days (3 months). Photos from scans that work normally are not kept.</p>
 
         <h3>Product Information From Scans</h3>
         <p>For each product a scan finds, we keep a record of the product: its name, brand, category, the ingredients we read and the verdict, with the school of thought, the region set on your phone, the app language, the time of the scan and an estimate of the country the scan was made in. We estimate that country when the scan reaches us, from the country of your internet connection (looked up inside our own service, with no outside lookup service) and your phone's time zone. In these product records we keep only that country: never your connection's address, your time zone, a city or a location. These records contain no name, account, device identifier, GPS or location-services data, or photo, so they do not say who scanned a product. We use them to improve answers and to list each product under the country where it was scanned. Like any online service, our hosting provider's systems keep short-lived technical logs of each connection, including its network address, to run and secure the service; we do not use those logs to locate you.</p>
@@ -96,26 +110,32 @@
         <p>Some of these product records are published on halalsnap.org (the "Just checked" feed and one page per product) so anyone can look a product up. Only clear reads of a named brand are published, and a "not halal" result only after two scans agree. A published entry shows the product name and brand, the ingredients we read, the verdict and school of thought, the country where we estimate it was scanned (from the connection and the phone's time zone, or otherwise the phone's region setting; never a city or a location), and roughly when it was checked. Nothing in it identifies who scanned it. If a published product looks wrong, email <a href="mailto:feedback@halalsnap.com">feedback@halalsnap.com</a> and we will check and correct or remove it.</p>
 
         <h3>Visits to halalsnap.org</h3>
-        <p>To learn whether this website helps people find the app, we count visits to halalsnap.org. Each time a page opens we record which page it was, the page or site you came from, your screen width, the time, and any campaign tags in the link. When you tap an App Store or Google Play button we record which store and which part of the site the button was on. A random visitor ID, kept in your browser's local storage, lets us count returning visitors without counting them twice; it is not linked to your name, your account or the app on your phone, and clearing your browser data removes it. We use no cookies and no advertising pixels, and we do not record what you type or how you move around a page. These counts are processed for us by PostHog, our analytics provider in the United States, which receives your connection's network address with each visit and uses it to estimate your country. If your browser sends a "Do Not Track" or Global Privacy Control signal, nothing is counted.</p>
+        <p>To learn whether this website helps people find the app, we count visits to halalsnap.org. Each time a page opens we record which page it was, the page or site you came from, your screen width, the time, and any campaign tags in the link. When you tap an App Store or Google Play button we record which store and which part of the site the button was on. A random visitor ID, kept in your browser's local storage, lets us count returning visitors without counting them twice; it is not linked to your name or to the app on your phone, and clearing your browser data removes it. We use no cookies and no advertising pixels, and we do not record what you type or how you move around a page. These counts are processed for us by PostHog, our analytics provider in the United States, which receives your connection's network address with each visit and uses it to estimate your country. If your browser sends a "Do Not Track" or Global Privacy Control signal, nothing is counted.</p>
 
         <h2>3. How We Use Your Information</h2>
         <ul>
-            <li><strong>Product Analysis:</strong> Camera images are used for halal ingredient analysis</li>
+            <li><strong>Product Analysis:</strong> Photos, and the details sent with them, are used to read the label and work out the verdict</li>
             <li><strong>Public Product Library:</strong> Product records with nothing that identifies you are published on halalsnap.org (see section 2)</li>
-            <li><strong>Error Analysis:</strong> Photos from scans that fail, that need a second try, or that you report are used only to find and fix errors, then deleted after 90 days</li>
-            <li><strong>Service Improvement:</strong> Usage data helps us enhance the app experience</li>
+            <li><strong>Error Analysis:</strong> Photos from scans that fail or need a second try are used only to find and fix errors, then deleted after 90 days</li>
+            <li><strong>Service Improvement:</strong> Usage data and crash reports help us improve accuracy, fix problems and find brands to work with on halal options</li>
             <li><strong>Website Visits:</strong> Visit counts show us which pages of halalsnap.org help people find the app (see section 2)</li>
-            <li><strong>Notifications:</strong> Weekly reminders for credit refreshes (with your permission)</li>
+            <li><strong>Notifications:</strong> A heads-up on the 1st of the month when free scans are added, and a weekly reminder about the product library if you turn it on (with your permission). These are scheduled on your phone</li>
         </ul>
 
         <h2>4. Data Storage and Security</h2>
-        <p>Your data is stored securely using Supabase infrastructure with encryption. We implement industry-standard security measures to protect your information.</p>
+        <p>Your scan history, saved products, settings and "Watch for" picks are kept on your phone. We do not back them up, so we cannot restore them if you lose the phone or remove the app. (Your phone's own backup, if you use one, may include them.) The records we keep on our server are stored in Singapore with Supabase, our database provider, and are encrypted in transit and at rest.</p>
 
         <h2>5. Data Sharing</h2>
         <p>We do not sell, trade, or share your personal information with third parties except:</p>
         <ul>
-            <li>For halal analysis processing (anonymous image data only)</li>
-            <li>To count visits to halalsnap.org (PostHog, our analytics provider; see "Visits to halalsnap.org" in section 2)</li>
+            <li>Google Gemini, which reads your photos and the details sent with a scan, and translates text in the app</li>
+            <li>Supabase, which hosts our server and database</li>
+            <li>PostHog, which processes usage data and counts visits to halalsnap.org</li>
+            <li>Sentry, which processes crash reports</li>
+            <li>Langfuse, in the European Union, which keeps technical timings of our AI requests, with no photo, label text or device ID</li>
+            <li>Resend, which delivers the feedback you send us</li>
+            <li>Apple and Google, to check purchases</li>
+            <li>Open Food Facts, when the app looks a product up</li>
             <li>When required by law</li>
             <li>To protect our rights and safety</li>
         </ul>
@@ -123,35 +143,42 @@
         <h2>6. Your Rights</h2>
         <p>You have the right to:</p>
         <ul>
-            <li>Access your data</li>
-            <li>Delete your account and data</li>
+            <li>Ask for a copy of the data linked to your device ID</li>
+            <li>Delete the data on your phone, and ask us to delete the data linked to your device ID (see section 7)</li>
             <li>Opt out of notifications</li>
             <li>Revoke camera permissions</li>
         </ul>
 
         <div class="data-deletion">
             <h2 id="data-deletion">7. How to Delete Your Data</h2>
-            <p><strong>HalalSnap stores your scan history and settings locally on your device.</strong> You have complete control over deleting them:</p>
+            <p><strong>HalalSnap stores your scan history and settings locally on your device.</strong> You can delete them yourself:</p>
             
             <div class="steps">
-                <h3>🔹 Method 1: In-App Data Deletion</h3>
+                <h3>Method 1: In-App Data Deletion</h3>
                 <div class="step">1. Open HalalSnap app</div>
                 <div class="step">2. Go to <strong>Settings</strong> (gear icon)</div>
                 <div class="step">3. Scroll to <strong>"App Settings"</strong> section</div>
                 <div class="step">4. Tap <strong>"Clear All Data"</strong></div>
                 <div class="step">5. Confirm deletion</div>
-                <p><em>This removes: scan history, usage statistics, tutorial flags, language preferences</em></p>
-                <p><em>Preserved: credits and subscription status</em></p>
+                <p><em>This removes: scan history, scan counts, tutorial flags and language choice</em></p>
+                <p><em>Kept: your scan balance, plan, saved products, school of thought and "Watch for" picks</em></p>
             </div>
 
             <div class="steps">
-                <h3>🔹 Method 2: Complete App Removal</h3>
+                <h3>Method 2: Remove the App</h3>
                 <div class="step">1. Uninstall HalalSnap from your device</div>
-                <div class="step">2. This permanently removes ALL app data</div>
-                <p><em>This removes: everything including credits and subscription</em></p>
+                <div class="step">2. This removes the HalalSnap data kept on your phone</div>
+                <p><em>It does not cancel a subscription (do that in your App Store or Google Play account) and does not delete the records on our server</em></p>
             </div>
 
-            <p><strong>Data Retention:</strong> Scan history and settings live on your device, so deleting them there is immediate and permanent. Feedback and reports you send are kept on our servers until you ask us to delete them: email <a href="mailto:privacy@halalsnap.org">privacy@halalsnap.org</a> with roughly when you sent it. Photos kept from scans that went wrong (see section 2) are deleted automatically after 90 days (3 months). Product records (see section 2) contain nothing that identifies you, so they cannot be traced back to you; some are published in the public product library.</p>
+            <div class="steps">
+                <h3>Method 3: Ask Us to Delete the Rest</h3>
+                <div class="step">1. Before removing the app, go to <strong>Settings</strong> and tap <strong>"Device ID"</strong> to see and share your ID</div>
+                <div class="step">2. Email it to <a href="mailto:privacy@halalsnap.org">privacy@halalsnap.org</a> and ask us to delete your data</div>
+                <p><em>This covers the records linked to your device ID: usage data, scan balance, purchase and invite records, feedback and reports</em></p>
+            </div>
+
+            <p><strong>Data Retention:</strong> Scan history and settings live on your device, so deleting them there is immediate and permanent. Records linked to your device ID, including feedback and reports, are kept until you ask us to delete them (Method 3). Photos kept from scans that went wrong (see section 2) are deleted automatically after 90 days (3 months). Product records (see section 2) contain nothing that identifies you, so they cannot be traced back to you; some are published in the public product library.</p>
         </div>
 
         <h2>8. Children's Privacy</h2>
@@ -164,7 +191,7 @@
             <h2>10. Contact Us</h2>
             <p>If you have any questions about this Privacy Policy, please contact us at:</p>
             <p><strong>Email:</strong> privacy@halalsnap.org</p>
-            <p><strong>App:</strong> HalalSnap Settings > Contact Support</p>
+            <p><strong>App:</strong> HalalSnap Settings &gt; Send Feedback</p>
         </div>
     </div>
 </body>
